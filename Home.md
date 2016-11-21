@@ -3,7 +3,9 @@
 
 # 使用方法
 * 代码实现
-`  [self.view addSubview:self.rullerView];
+
+ ``` 
+[self.view addSubview:self.rullerView];
 
 -(DYScrollRulerView *)rullerView{
     if (!_rullerView) {
@@ -18,13 +20,19 @@
     }
     return _rullerView;
 }
-`
- * 滑动回调
-`#pragma mark - YKScrollRulerDelegate
+```
+
+* 滑动回调
+
+
+```
+#pragma mark - YKScrollRulerDelegate
 -(void)dyScrollRulerView:(DYScrollRulerView *)rulerView valueChange:(float)value{
     
     NSLog(@"value->%.f",value);
-}`
+}
+```
 
+
+***
 使用过程中有问题请加QQ或发邮件:584379066 备注：Git ScrollRuler
-
